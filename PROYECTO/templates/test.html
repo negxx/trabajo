@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Test Carrito</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<main class="products container" id="lista-1">
+  <div class="product">
+    <img src="{{ url_for('static', filename='img/1.png') }}" alt="">
+    <h3>Camisa Elisyum</h3>
+    <p class="precio">$200</p>
+    <a href="#" class="agregar-carrito btn-2" data-id="1">Agregar al carrito</a>
+  </div>
+</main>
+
+<div id="carrito">
+  <table id="lista-carrito">
+    <thead>
+      <tr>
+        <th>Imagen</th>
+        <th>Nombre</th>
+        <th>Precio</th>
+        <th></th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+  <div style="margin-top:12px; text-align:center;">
+    <p id="total-carrito">Total: $0</p>
+    <button id="btn-pagar" class="btn-1">Pagar con Mercado Pago (simulado)</button>
+    <a href="#" id="vaciar-carrito" class="btn-2">Vaciar Carrito</a>
+  </div>
+</div>
+
+<script src="{{ url_for('static', filename='script/script.js') }}"></script>
+</body>
+</html>

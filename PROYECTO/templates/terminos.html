@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Términos y Condiciones - Elisyum</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <div class="menu container"> 
+      <a href="{{ url_for('index') }}" class="logo">Elisyum</a>
+      <nav class="navbar">
+        <ul>
+          <li><a href="{{ url_for('index') }}">Inicio</a></li>
+          <li><a href="{{ url_for('static', filename='servicio.html') }}">Servicio</a></li>
+          <li><a href="{{ url_for('producto') }}">Producto</a></li>
+          <li><a href="{{ url_for('contactos') }}">Contacto</a></li>                   
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- CONTENIDO -->
+  <main class="container">
+    <h1>Términos y Condiciones</h1>
+    <p>Al utilizar el sitio web de Elisyum, aceptás los siguientes términos y condiciones:</p>
+    <ul>
+      <li>Los precios y promociones están sujetos a cambios sin previo aviso.</li>
+      <li>Las imágenes son ilustrativas y pueden diferir del producto real.</li>
+      <li>Los datos personales se manejan conforme a nuestra <a href="{{ url_for('privacidad') }}">Política de Privacidad</a>.</li>
+      <li>Las compras están sujetas a disponibilidad de stock.</li>
+      <li>Elisyum se reserva el derecho de cancelar pedidos por motivos de seguridad o errores de sistema.</li>
+    </ul>
+    <p>Para más información, escribinos a <strong>legales@elisyum.com</strong>.</p>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-content container">
+      <p>&copy; 2025 Elisyum - Todos los derechos reservados</p>
+    </div>
+  </footer>
+
+  <script src="{{ url_for('static', filename='script/script.js') }}"></script>
+</body>
+</html>

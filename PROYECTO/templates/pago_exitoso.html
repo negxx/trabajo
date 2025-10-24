@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Pago Exitoso - Elisyum</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; padding: 60px; }
+    .card { display: inline-block; padding: 30px; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+    .ok { font-size: 64px; color: #00a650; }
+    a.btn { display: inline-block; margin-top: 16px; padding: 10px 18px; border-radius: 8px; text-decoration: none; background: #007bff; color: #fff; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="ok">✅</div>
+    <h1>Pago realizado con éxito</h1>
+    <p>Gracias por tu compra.</p>
+    <a class="btn" href="{{ url_for('index') }}">Volver a la tienda</a>
+  </div>
+
+  <script src="{{ url_for('static', filename='script/script.js') }}"></script>
+</body>
+</html>

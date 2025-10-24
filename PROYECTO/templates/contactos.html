@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Contactos - Elisyum</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="{{ url_for('static', filename='img/favicon.png') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <style>
+    body { font-family: Arial, sans-serif; text-align:center; padding:60px; }
+    a { text-decoration:none; color:#007bff; }
+  </style>
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <div class="menu container"> 
+      <a href="{{ url_for('index') }}" class="logo">Elisyum</a>
+      <nav class="navbar">
+        <ul>
+          <li><a href="{{ url_for('index') }}">Inicio</a></li>
+          <li><a href="{{ url_for('static', filename='servicio.html') }}">Servicio</a></li>
+          <li><a href="{{ url_for('producto') }}">Producto</a></li>
+          <li><a href="{{ url_for('contactos') }}" class="active">Contacto</a></li>                   
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- CONTENIDO -->
+  <main class="container">
+    <h1>Contactos</h1>
+    <p>📧 contacto@elisyum.com</p>
+    <p>📞 +54 9 261 123 4567</p>
+    <p>📍 Av. San Martín 123, San Rafael, Mendoza</p>
+    <br>
+    <a href="{{ url_for('index') }}">Volver a la tienda</a>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-content container">
+      <p>&copy; 2025 Elisyum - Todos los derechos reservados</p>
+    </div>
+  </footer>
+
+  <script src="{{ url_for('static', filename='script/script.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Pagos Registrados - Elisyum</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <style>
+    body { font-family: Arial, sans-serif; padding: 40px; background: #f9f9f9; }
+    .pago { background: #fff; padding: 20px; margin-bottom: 20px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); }
+    .pago h2 { margin-top: 0; }
+    .pago ul { padding-left: 20px; }
+    .pago li { margin-bottom: 6px; }
+  </style>
+</head>
+<body>
+  <h1>Pagos registrados</h1>
+
+{% for pago in pagos %}
+  <div class="pago">
+    <h2>Pago #{{ pago.id }}</h2>
+    <p><strong>Fecha:</strong> {{ pago.fecha.strftime('%d/%m/%Y %H:%M') }}</p>
+    <p><strong>Total:</strong> ${{ "%.2f"|format(pago.total) }}</p>
+    <p><strong>Productos:</strong></p>
+    <ul>
+      {% for item in pago.productos %}
+        <li>{{ item.titulo }} - ${{ item.precio }}</li>
+      {% endfor %}
+    </ul>
+  </div>
+{% else %}
+  <p>No hay pagos registrados aún.</p>
+{% endfor %}
+
+</body>
+</html>
